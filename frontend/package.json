@@ -1,0 +1,21 @@
+{
+  "name": "blogsphere-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node tests/authStorage.test.js && node tests/authResetFlows.test.js && node tests/blogFormFixes.test.js && node tests/theme.test.js && node tests/finalBugFixes.test.js && node tests/accessibilityBaseline.test.js && node tests/contrastAndTouchTargets.test.js && node tests/step3Accessibility.test.js && node tests/step4LoadingStates.test.js && node tests/step5Typography.test.js && node tests/step5Icons.test.js && node tests/step6ButtonLoading.test.js && node tests/step7ShareConfirmation.test.js && node tests/step9aWorkspaceMutations.test.js && node tests/step9bAdminSearchRace.test.js && node tests/step10CodeSplitting.test.js && node tests/step11ReadingProgress.test.js && node tests/step12bHomepageHero.test.js && node tests/step12cEditorialCards.test.js && node tests/step13bSharedUiFoundations.test.js && node tests/step13cDashboardOverview.test.js && node tests/step13cProfilePolish.test.js && node tests/step13cBlogEditor.test.js && node tests/step14aAdminDashboard.test.js && node tests/step14bAdminTables.test.js && node tests/step14cAdminCategories.test.js && node tests/step14dAdminCommunication.test.js && node tests/step15bAuthPages.test.js && node tests/step15cBlogsPage.test.js && node tests/step15dAboutPage.test.js && node tests/step15eContactPage.test.js && node tests/step15fNavbarFooter.test.js && node tests/qa2aMarkdownRendering.test.js && node tests/qa2bInputAccessibility.test.js && node tests/qa2cDrawerAndTouchTargets.test.js && node tests/qa2ePublicPolish.test.js"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^7.18.8"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.4.6"
+  }
+}
